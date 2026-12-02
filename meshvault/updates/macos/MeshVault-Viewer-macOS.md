@@ -1,118 +1,148 @@
-# MeshVault 2.6.2
+# MeshVault 2.7
 
-- **Windows Classic.** Fixed the “Unsupported MeshVault preview scene version” error when opening some STL and 3MF previews.
-- **MeshVault Server.** Fixed a browser preview error that prevented some large 3MF projects from opening. Previews retain model colours, part placement and plate selection.
+- **Save virtual model.** Keep a model’s details and images before downloading the file. A later download through MeshVault Connect can attach the file to the same entry.
+- **Save collections.** Save collections from MakerWorld and Printables to the Collections tab in MeshVault. Models are added as virtual entries, and MeshVault fills in missing details in the background.
+- **MeshVault Server MCP Bridge.** Connect Claude Desktop, Codex or Cursor to your MeshVault Server.
+- **macOS Viewer.** The Finder thumbnail component includes .NET security fixes.
 
 ## Release notes in other languages
 
 <details>
 <summary>English (US)</summary>
 
-- **Windows Classic.** Fixed the “Unsupported MeshVault preview scene version” error when opening some STL and 3MF previews.
-- **MeshVault Server.** Fixed a browser preview error that prevented some large 3MF projects from opening. Previews retain model colors, part placement, and plate selection.
+- **Save virtual model.** Keep a model’s details and images before downloading the file. A later download through MeshVault Connect can attach the file to the same entry.
+- **Save collections.** Save collections from MakerWorld and Printables to the Collections tab in MeshVault. Models are added as virtual entries, and MeshVault fills in missing details in the background.
+- **MeshVault Server MCP Bridge.** Connect Claude Desktop, Codex, or Cursor to your MeshVault Server.
+- **macOS Viewer.** The Finder thumbnail component includes .NET security fixes.
 
 </details>
 
 <details>
 <summary>Čeština</summary>
 
-- **Windows Classic.** Opravena chyba „Unsupported MeshVault preview scene version“ při otevírání náhledů některých souborů STL a 3MF.
-- **MeshVault Server.** Opravena chyba náhledu v prohlížeči, která bránila otevření některých velkých projektů 3MF. Náhledy zachovávají barvy modelů, rozmístění dílů a výběr tiskové podložky.
+- **Uložit virtuální model.** Uchovejte údaje o modelu a jeho obrázky ještě před stažením souboru. Pokud soubor později stáhnete přes MeshVault Connect, může se připojit ke stejné položce.
+- **Uložit kolekce.** Uložte kolekce z webů MakerWorld a Printables na kartu Kolekce v aplikaci MeshVault. Modely se přidají jako virtuální položky a MeshVault na pozadí doplní chybějící údaje.
+- **MeshVault Server MCP Bridge.** Připojte Claude Desktop, Codex nebo Cursor ke své instanci MeshVault Server.
+- **Viewer pro macOS.** Komponenta pro vytváření miniatur ve Finderu obsahuje bezpečnostní opravy .NET.
 
 </details>
 
 <details>
 <summary>Dansk</summary>
 
-- **Windows Classic.** Rettet fejlen »Unsupported MeshVault preview scene version«, som opstod ved åbning af forhåndsvisninger af visse STL- og 3MF-filer.
-- **MeshVault Server.** Rettet en fejl i browserens forhåndsvisning, som forhindrede visse store 3MF-projekter i at åbne. Forhåndsvisningen bevarer modellernes farver, delenes placering og valg af byggeplade.
+- **Gem virtuel model.** Behold modellens oplysninger og billeder, før du henter filen. Hvis du henter filen senere via MeshVault Connect, kan den knyttes til den samme post.
+- **Gem samlinger.** Gem samlinger fra MakerWorld og Printables på fanen Samlinger i MeshVault. Modellerne tilføjes som virtuelle poster, og MeshVault udfylder manglende oplysninger i baggrunden.
+- **MeshVault Server MCP Bridge.** Forbind Claude Desktop, Codex eller Cursor med din MeshVault Server.
+- **Viewer til macOS.** Finder-komponenten til miniaturer indeholder sikkerhedsrettelser til .NET.
 
 </details>
 
 <details>
 <summary>Deutsch</summary>
 
-- **Windows Classic.** Der Fehler „Unsupported MeshVault preview scene version“ beim Öffnen der Vorschau einiger STL- und 3MF-Dateien wurde behoben.
-- **MeshVault Server.** Ein Fehler in der Browser-Vorschau wurde behoben, der das Öffnen einiger großer 3MF-Projekte verhinderte. Modellfarben, die Platzierung der Teile und die Auswahl der Druckplatte bleiben in der Vorschau erhalten.
+- **Virtuelles Modell speichern.** Speichern Sie Informationen und Bilder zu einem Modell, bevor Sie die Datei herunterladen. Laden Sie die Datei später über MeshVault Connect herunter, kann sie demselben Eintrag zugeordnet werden.
+- **Sammlungen speichern.** Speichern Sie Sammlungen von MakerWorld und Printables auf der Registerkarte „Sammlungen“ in MeshVault. Die Modelle werden als virtuelle Einträge hinzugefügt. MeshVault ergänzt fehlende Angaben im Hintergrund.
+- **MeshVault Server MCP Bridge.** Verbinden Sie Claude Desktop, Codex oder Cursor mit Ihrem MeshVault Server.
+- **Viewer für macOS.** Die Finder-Komponente für Miniaturansichten enthält Sicherheitskorrekturen für .NET.
 
 </details>
 
 <details>
 <summary>Deutsch (Schweiz)</summary>
 
-- **Windows Classic.** Der Fehler «Unsupported MeshVault preview scene version» beim Öffnen der Vorschau einiger STL- und 3MF-Dateien wurde behoben.
-- **MeshVault Server.** Ein Fehler in der Browser-Vorschau wurde behoben, der das Öffnen einiger grosser 3MF-Projekte verhinderte. Modellfarben, die Platzierung der Teile und die Auswahl der Druckplatte bleiben in der Vorschau erhalten.
+- **Virtuelles Modell speichern.** Speichern Sie Informationen und Bilder zu einem Modell, bevor Sie die Datei herunterladen. Laden Sie die Datei später über MeshVault Connect herunter, kann sie demselben Eintrag zugeordnet werden.
+- **Sammlungen speichern.** Speichern Sie Sammlungen von MakerWorld und Printables auf der Registerkarte «Sammlungen» in MeshVault. Die Modelle werden als virtuelle Einträge hinzugefügt. MeshVault ergänzt fehlende Angaben im Hintergrund.
+- **MeshVault Server MCP Bridge.** Verbinden Sie Claude Desktop, Codex oder Cursor mit Ihrem MeshVault Server.
+- **Viewer für macOS.** Die Finder-Komponente für Miniaturansichten enthält Sicherheitskorrekturen für .NET.
 
 </details>
 
 <details>
 <summary>Español</summary>
 
-- **Windows Classic.** Se ha corregido el error «Unsupported MeshVault preview scene version» al abrir las vistas previas de algunos archivos STL y 3MF.
-- **MeshVault Server.** Se ha corregido un error de la vista previa del navegador que impedía abrir algunos proyectos 3MF grandes. La vista previa conserva los colores de los modelos, la posición de las piezas y la selección de la placa de impresión.
+- **Guardar un modelo virtual.** Conserva los datos y las imágenes de un modelo antes de descargar el archivo. Si lo descargas más adelante con MeshVault Connect, el archivo se puede adjuntar a la misma entrada.
+- **Guardar colecciones.** Guarda colecciones de MakerWorld y Printables en la pestaña Colecciones de MeshVault. Los modelos se añaden como entradas virtuales y MeshVault completa los datos que faltan en segundo plano.
+- **MeshVault Server MCP Bridge.** Conecta Claude Desktop, Codex o Cursor a tu MeshVault Server.
+- **MeshVault Viewer para macOS.** El componente de miniaturas de Finder incluye correcciones de seguridad de .NET.
 
 </details>
 
 <details>
 <summary>Suomi</summary>
 
-- **Windows Classic.** Korjattu joidenkin STL- ja 3MF-tiedostojen esikatselun avaamisen yhteydessä ilmennyt virhe ”Unsupported MeshVault preview scene version”.
-- **MeshVault Server.** Korjattu selaimen esikatseluvirhe, joka esti joidenkin suurten 3MF-projektien avaamisen. Esikatselu säilyttää mallien värit ja osien sijoittelun sekä mahdollistaa tulostusalustan valinnan.
+- **Tallenna virtuaalinen malli.** Säilytä mallin tiedot ja kuvat ennen tiedoston lataamista. Kun lataat mallin myöhemmin MeshVault Connectilla, tiedoston voi liittää samaan merkintään.
+- **Tallenna kokoelmia.** Tallenna MakerWorldin ja Printablesin kokoelmia MeshVaultin Kokoelmat-välilehdelle. Mallit lisätään virtuaalisina merkintöinä, ja MeshVault täydentää puuttuvat tiedot taustalla.
+- **MeshVault Server MCP Bridge.** Yhdistä Claude Desktop, Codex tai Cursor omaan MeshVault Serveriisi.
+- **MeshVault Viewer macOS:lle.** Finderin pienoiskuvakomponentti sisältää .NETin tietoturvakorjauksia.
 
 </details>
 
 <details>
 <summary>Français</summary>
 
-- **Windows Classic.** Correction de l’erreur « Unsupported MeshVault preview scene version » lors de l’ouverture de l’aperçu de certains fichiers STL et 3MF.
-- **MeshVault Server.** Correction d’une erreur d’aperçu dans le navigateur qui empêchait l’ouverture de certains projets 3MF volumineux. Les aperçus conservent les couleurs des modèles, le placement des pièces et la sélection du plateau.
+- **Enregistrer un modèle virtuel.** Conservez les informations et les images d’un modèle avant de télécharger le fichier. Un téléchargement ultérieur via MeshVault Connect peut associer le fichier à la même entrée.
+- **Enregistrer des collections.** Enregistrez les collections de MakerWorld et Printables dans l’onglet Collections de MeshVault. Les modèles sont ajoutés sous forme d’entrées virtuelles et MeshVault complète les informations manquantes en arrière-plan.
+- **MeshVault Server MCP Bridge.** Connectez Claude Desktop, Codex ou Cursor à votre MeshVault Server.
+- **MeshVault Viewer pour macOS.** Le composant de vignettes du Finder intègre des correctifs de sécurité .NET.
 
 </details>
 
 <details dir="rtl">
 <summary>עברית</summary>
 
-- **Windows Classic.** תוקנה השגיאה “Unsupported MeshVault preview scene version” שהופיעה בעת פתיחת תצוגות מקדימות של חלק מקובצי STL ו־3MF.
-- **MeshVault Server.** תוקנה שגיאה בתצוגה המקדימה בדפדפן שמנעה פתיחה של פרויקטי 3MF גדולים מסוימים. התצוגות המקדימות שומרות על צבעי המודל ומיקום החלקים ומאפשרות לבחור את משטח ההדפסה.
+- **שמירת מודל וירטואלי.** שמרו את פרטי המודל ואת התמונות שלו לפני הורדת הקובץ. הורדה מאוחרת יותר דרך MeshVault Connect יכולה לצרף את הקובץ לאותה רשומה.
+- **שמירת אוספים.** שמרו אוספים מ־MakerWorld ומ־Printables בכרטיסייה ״אוספים״ ב־MeshVault. המודלים מתווספים כרשומות וירטואליות, ו־MeshVault משלים פרטים חסרים ברקע.
+- **MeshVault Server MCP Bridge.** חברו את Claude Desktop, Codex או Cursor לשרת MeshVault Server שלכם.
+- **MeshVault Viewer ל־macOS.** הרכיב שמפיק תמונות ממוזערות ב־Finder כולל תיקוני אבטחה של .NET.
 
 </details>
 
 <details>
 <summary>Norsk bokmål</summary>
 
-- **Windows Classic.** Rettet feilen «Unsupported MeshVault preview scene version» ved åpning av enkelte STL- og 3MF-forhåndsvisninger.
-- **MeshVault Server.** Rettet en feil som hindret at enkelte store 3MF-prosjekter kunne åpnes i nettleserens forhåndsvisning. Forhåndsvisningen bevarer modellfarger, delenes plassering og valg av byggeplate.
+- **Lagre en virtuell modell.** Behold modellens detaljer og bilder før du laster ned filen. En senere nedlasting via MeshVault Connect kan knytte filen til den samme oppføringen.
+- **Lagre samlinger.** Lagre samlinger fra MakerWorld og Printables i Samlinger-fanen i MeshVault. Modellene legges til som virtuelle oppføringer, og MeshVault fyller inn manglende detaljer i bakgrunnen.
+- **MeshVault Server MCP Bridge.** Koble Claude Desktop, Codex eller Cursor til MeshVault-serveren din.
+- **macOS Viewer.** Miniatyrbildekomponenten for Finder inneholder sikkerhetsrettelser for .NET.
 
 </details>
 
 <details>
 <summary>Nederlands</summary>
 
-- **Windows Classic.** De fout ‘Unsupported MeshVault preview scene version’ opgelost die optrad bij het openen van voorbeelden van sommige STL- en 3MF-bestanden.
-- **MeshVault Server.** Een fout opgelost waardoor sommige grote 3MF-projecten niet in de browserweergave konden worden geopend. De modelkleuren, de plaatsing van onderdelen en de keuze van de bouwplaat blijven beschikbaar.
+- **Virtueel model opslaan.** Bewaar de modelgegevens en afbeeldingen voordat je het bestand downloadt. Een latere download via MeshVault Connect kan het bestand aan dezelfde vermelding koppelen.
+- **Collecties opslaan.** Sla collecties van MakerWorld en Printables op in het tabblad Collecties in MeshVault. Modellen worden als virtuele vermeldingen toegevoegd en MeshVault vult ontbrekende gegevens op de achtergrond aan.
+- **MeshVault Server MCP Bridge.** Verbind Claude Desktop, Codex of Cursor met je MeshVault Server.
+- **macOS Viewer.** De Finder-component voor miniaturen bevat beveiligingsupdates voor .NET.
 
 </details>
 
 <details>
 <summary>Português (Brasil)</summary>
 
-- **Windows Classic.** Corrigido o erro “Unsupported MeshVault preview scene version” ao abrir a pré-visualização de alguns arquivos STL e 3MF.
-- **MeshVault Server.** Corrigido um erro na pré-visualização no navegador que impedia a abertura de alguns projetos 3MF grandes. A pré-visualização preserva as cores do modelo, o posicionamento das peças e a seleção da mesa de impressão.
+- **Salvar modelo virtual.** Guarde os detalhes e as imagens do modelo antes de baixar o arquivo. Um download posterior pelo MeshVault Connect pode anexar o arquivo à mesma entrada.
+- **Salvar coleções.** Salve coleções do MakerWorld e do Printables na aba Coleções do MeshVault. Os modelos são adicionados como entradas virtuais, e o MeshVault preenche os detalhes que faltam em segundo plano.
+- **MeshVault Server MCP Bridge.** Conecte o Claude Desktop, o Codex ou o Cursor ao seu MeshVault Server.
+- **macOS Viewer.** O componente de miniaturas do Finder inclui correções de segurança do .NET.
 
 </details>
 
 <details>
 <summary>Русский</summary>
 
-- **Windows Classic.** Исправлена ошибка «Unsupported MeshVault preview scene version», возникавшая при открытии предварительного просмотра некоторых файлов STL и 3MF.
-- **MeshVault Server.** Исправлена ошибка, из-за которой некоторые крупные проекты 3MF не открывались в окне предварительного просмотра в браузере. При просмотре сохраняются цвета модели и расположение деталей, а также возможность выбора печатной пластины.
+- **Сохранение виртуальной модели.** Сохраняйте сведения о модели и изображения до загрузки файла. При последующей загрузке через MeshVault Connect файл можно прикрепить к той же записи.
+- **Сохранение коллекций.** Сохраняйте коллекции с MakerWorld и Printables на вкладке «Коллекции» в MeshVault. Модели добавляются в виде виртуальных записей, а недостающие сведения MeshVault заполняет в фоновом режиме.
+- **MeshVault Server MCP Bridge.** Подключите Claude Desktop, Codex или Cursor к своему серверу MeshVault.
+- **macOS Viewer.** В компонент миниатюр Finder включены исправления безопасности .NET.
 
 </details>
 
 <details>
 <summary>Svenska</summary>
 
-- **Windows Classic.** Åtgärdade felet ”Unsupported MeshVault preview scene version” när förhandsvisningen öppnades för vissa STL- och 3MF-filer.
-- **MeshVault Server.** Åtgärdade ett fel som hindrade vissa stora 3MF-projekt från att öppnas i webbläsarens förhandsvisning. Modellfärgerna och delarnas placering bevaras, och det går fortfarande att välja byggplatta.
+- **Spara en virtuell modell.** Spara modellens uppgifter och bilder innan du laddar ned filen. En senare nedladdning via MeshVault Connect kan koppla filen till samma post.
+- **Spara samlingar.** Spara samlingar från MakerWorld och Printables på fliken Samlingar i MeshVault. Modellerna läggs till som virtuella poster och MeshVault fyller i uppgifter som saknas i bakgrunden.
+- **MeshVault Server MCP Bridge.** Anslut Claude Desktop, Codex eller Cursor till din MeshVault Server.
+- **macOS Viewer.** Komponenten för Finder-miniatyrer innehåller säkerhetskorrigeringar för .NET.
 
 </details>
