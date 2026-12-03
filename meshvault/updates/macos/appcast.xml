@@ -6,6 +6,17 @@
         <description>MeshVault Direct updates for macOS.</description>
         <language>en-au</language>
         <item>
+            <title>2.7.2</title>
+            <pubDate>Thu, 03 Dec 2026 18:04:35 +0000</pubDate>
+            <link>https://www.meshvault.app</link>
+            <sparkle:version>1242</sparkle:version>
+            <sparkle:shortVersionString>2.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink>https://www.meshvault.app/updates/macos/MeshVault-macOS-Apple-Silicon-2.7.2.1242.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.7.2.0/MeshVault-macOS-Apple-Silicon-2.7.2.1242.dmg" length="172974059" type="application/octet-stream" sparkle:edSignature="VusjUqZvkxRcmhS95SrGG+h17cik4plYDe5rk9uG77FVRfZhw7/PNHMklg9z20rsEzt+eQYjXbJBXY41qDQXAQ=="/>
+        </item>
+        <item>
             <title>2.7.1</title>
             <pubDate>Thu, 03 Dec 2026 16:05:15 +0000</pubDate>
             <link>https://www.meshvault.app</link>
@@ -119,17 +130,6 @@
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <sparkle:releaseNotesLink>https://www.meshvault.app/updates/macos/MeshVault-macOS-Apple-Silicon-2.5.0.1226.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.5.0.0/MeshVault-macOS-Apple-Silicon-2.5.0.1226.dmg" length="67536064" type="application/octet-stream" sparkle:edSignature="qe63vy8mMvPVAWa4kkjE5n/nQcw+GnVtWKE8YRFahLu1Z+f+W61TD9jDhwUxwlVlILE6E51fKdWrRfy82rSOAw=="/>
-        </item>
-        <item>
-            <title>2.4.3</title>
-            <pubDate>Tue, 20 Oct 2026 21:49:31 +0000</pubDate>
-            <link>https://www.meshvault.app</link>
-            <sparkle:version>1221</sparkle:version>
-            <sparkle:shortVersionString>2.4.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink>https://www.meshvault.app/updates/macos/MeshVault-macOS-Apple-Silicon-2.4.3.1221.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.4.3.0/MeshVault-macOS-Apple-Silicon-2.4.3.1221.dmg" length="66962167" type="application/octet-stream" sparkle:edSignature="5p4F0O5WhVGIJpCkyLF2POylY+ISdSzBTpWoafI3TWr/GYeXiRw+eCT9RZy9RxL7V57TPCKeANu+uEcstOKdAw=="/>
         </item>
         <item>
             <title>1.5.0</title>
