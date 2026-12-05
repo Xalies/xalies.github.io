@@ -3,15 +3,15 @@
     <channel>
         <title>MeshVault Viewer</title>
         <item>
-            <title>2.7.0</title>
-            <pubDate>Wed, 02 Dec 2026 00:45:49 +0000</pubDate>
+            <title>2.7.3</title>
+            <pubDate>Sat, 05 Dec 2026 02:35:07 +0000</pubDate>
             <link>https://www.meshvault.app</link>
-            <sparkle:version>1238</sparkle:version>
-            <sparkle:shortVersionString>2.7.0</sparkle:shortVersionString>
+            <sparkle:version>1244</sparkle:version>
+            <sparkle:shortVersionString>2.7.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <sparkle:releaseNotesLink>https://www.meshvault.app/updates/macos/MeshVault-Viewer-macOS.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.7.0.0/MeshVault-Viewer-macOS.dmg" length="118845153" type="application/octet-stream" sparkle:edSignature="cq3u8BlJC7mUlbniBcIBbAsmrNzq1d+y+T0Zg48ebA4HbtlwLKh208zEDLoXtA1MBeQSqvs2hf3ca2DeGrESDA=="/>
+            <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.7.3.0/MeshVault-Viewer-macOS.dmg" length="118871740" type="application/octet-stream" sparkle:edSignature="9Lqcmlbmj8AAkgFbMCF0GloePM8SWnkKz42GyWfGTwM9XtviEFfPVHi1ntGBJNzyYJBCQmVbE2w+V7Vk1x++BQ=="/>
         </item>
     </channel>
 </rss>
