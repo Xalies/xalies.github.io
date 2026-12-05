@@ -3,6 +3,16 @@
     <channel>
         <title>MeshVault</title>
         <item>
+            <title>2.7.3</title>
+            <pubDate>Sat, 05 Dec 2026 02:18:41 +0000</pubDate>
+            <link>https://www.meshvault.app</link>
+            <sparkle:version>1243</sparkle:version>
+            <sparkle:shortVersionString>2.7.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://www.meshvault.app/updates/macos/MeshVault-macOS-Intel-2.7.3.1243.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.7.3.0/MeshVault-macOS-Intel-2.7.3.1243.dmg" length="185274452" type="application/octet-stream" sparkle:edSignature="D9+YTtioZXQEEl6POLNFlrvrO/arwFLJiKAJkihxCdA9brSvKW4tNJuiaC5a9ArP3V8Je9B0R5hI/0FSyBFcCQ=="/>
+        </item>
+        <item>
             <title>2.7.2</title>
             <pubDate>Thu, 03 Dec 2026 18:04:53 +0000</pubDate>
             <link>https://www.meshvault.app</link>
@@ -107,16 +117,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://www.meshvault.app/updates/macos/MeshVault-macOS-Intel-2.5.0.1228.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.5.0.1/MeshVault-macOS-Intel-2.5.0.1228.dmg" length="72248266" type="application/octet-stream" sparkle:edSignature="/J3IHVHNYvrDo1X+VldONN5zFXK2AJAlCaYD3MqW0J8BROVgsCVK6V17/QDxGR0HHy/eaovoO5WPYu8K2oEzDw=="/>
-        </item>
-        <item>
-            <title>2.5.0</title>
-            <pubDate>Thu, 22 Oct 2026 17:34:26 +0000</pubDate>
-            <link>https://www.meshvault.app</link>
-            <sparkle:version>1227</sparkle:version>
-            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://www.meshvault.app/updates/macos/MeshVault-macOS-Intel-2.5.0.1227.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/Xalies/xalies.github.io/releases/download/v2.5.0.0/MeshVault-macOS-Intel-2.5.0.1227.dmg" length="72248323" type="application/octet-stream" sparkle:edSignature="rvExiILKtM8A9AnxGIAPPnFLVHPZvT4nxxKn8m+3zm6T7a4AHaZLTnp9CrJzEQoNloimZRmLDn6rLCIg/sSoCA=="/>
         </item>
     </channel>
 </rss>
