@@ -6,11 +6,15 @@ const vm = require("node:vm");
 const html = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
 const viewerDownloads = html.match(/<article\b[^>]*id="viewer-downloads"[\s\S]*?<\/article>/)?.[0];
 assert.ok(viewerDownloads, "The standalone Viewer needs its own download options");
-assert.match(viewerDownloads, /^<article\b[^>]*\shidden>/, "The standalone Viewer downloads are temporarily hidden");
+const viewerHidden = /^<article\b[^>]*\shidden>/.test(viewerDownloads);
 const viewerLinks = [...viewerDownloads.matchAll(/href="([^"]+)"/g)].map(match => match[1]);
-for (const asset of ["MeshVault-Viewer-win-x64-setup.exe", "MeshVault-Viewer-linux-x64-setup.deb", "MeshVault-Viewer-linux-x64.AppImage"]) {
-    assert.ok(viewerLinks.some(url => /^https:\/\/github.com\/Xalies\/xalies\.github\.io\/releases\/download\/v\d+\.\d+\.\d+\.\d+\//.test(url)
-        && url.endsWith(`/${asset}`)), `Missing published Viewer download: ${asset}`);
+const hasPublishedViewerAsset = asset => viewerLinks.some(url =>
+    /^https:\/\/github\.com\/Xalies\/xalies\.github\.io\/releases\/download\/v\d+\.\d+\.\d+\.\d+\//.test(url) && url.endsWith(`/${asset}`));
+assert.ok(hasPublishedViewerAsset("MeshVault-Viewer-setup-win-x64.exe")
+    || (viewerHidden && hasPublishedViewerAsset("MeshVault-Viewer-win-x64-setup.exe")),
+    "Visible Windows Viewer downloads require the renamed installer");
+for (const asset of ["MeshVault-Viewer-linux-x64-setup.deb", "MeshVault-Viewer-linux-x64.AppImage"]) {
+    assert.ok(hasPublishedViewerAsset(asset), `Missing published Viewer download: ${asset}`);
 }
 const appImageLink = html.match(/<a\b[^>]*id="linux-appimage-download"[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/);
 assert.ok(appImageLink, "The Linux download card needs an AppImage link");
